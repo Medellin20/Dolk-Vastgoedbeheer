@@ -14,15 +14,13 @@ export default function ConditionsGeneralesPage() {
 
       <h2>Bezichtigingsaanvragen</h2>
       <p>
-        Voor het versturen van een bezichtigingsaanvraag via de website is geen betaling nodig. Het
-        gewenste tijdstip is onder voorbehoud van bevestiging door Vastgoed Beheer B.V., dat contact
+         Het gewenste tijdstip is onder voorbehoud van bevestiging door Vastgoed Beheer B.V., dat contact
         opneemt met de klant om de afspraak te organiseren.
       </p>
 
       <h2>Reserveringsaanvragen</h2>
       <p>
-        Het versturen van een reserveringsaanvraag betekent geen definitieve aanvaarding en vereist
-        geen betaling op de website. Vastgoed Beheer B.V. beoordeelt het dossier, deelt de beslissing mee
+      Vastgoed Beheer B.V. beoordeelt het dossier, deelt de beslissing mee
         en regelt eventuele vervolgstappen rechtstreeks met de klant.
       </p>
 
